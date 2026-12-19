@@ -2,28 +2,46 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Security Assessment</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Alert</title>
 <style>
+{ box-sizing: border-box; }
 body {
+  margin: 0;
   background: #080808;
-  color: #ff3333;
+  color: white;
   font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  padding-top: 150px;
+}
+.panel {
+  padding: 35px 20px;
+  border: 1px solid #b00020;
+  max-width: 90%;
+  border-radius: 12px;
 }
 h1 {
-  font-size: 38px;
-  letter-spacing: 3px;
+  color: #ff3030;
+  font-size: 30px;
+  letter-spacing: 2px;
 }
-p {
-  color: white;
-  font-size: 20px;
+p { font-size: 18px; line-height: 1.7; }
+.small {
+  color: #999;
+  font-size: 12px;
+  margin-top: 35px;
 }
 </style>
 </head>
 <body>
+<div class="panel">
   <h1>GOODBYE, FAISAL.</h1>
   <p>THE TIME HAS COME.</p>
   <p>YOUR SECURITY TEST STARTS NOW.</p>
+  <div class="small">ETHICAL HACKING | SECURITY AWARENESS</div>
+</div>
 </body>
 </html>

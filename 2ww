@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Security Assessment</title>
+<style>
+body {
+  background: #080808;
+  color: #ff3333;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 150px;
+}
+h1 {
+  font-size: 38px;
+  letter-spacing: 3px;
+}
+p {
+  color: white;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+  <h1>GOODBYE, FAISAL.</h1>
+  <p>THE TIME HAS COME.</p>
+  <p>YOUR SECURITY TEST STARTS NOW.</p>
+</body>
+</html>
